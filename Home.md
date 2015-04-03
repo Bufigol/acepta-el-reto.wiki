@@ -30,7 +30,7 @@ Para cada caso de prueba, el programa escribirá en una línea el tiempo máximo
 
 Ningún cubo es tan grande como para poder estar más de un día completo sin cambiarse.
 
-# [Goteras](https://www.aceptaelreto.com/problem/statement.php?id=140)
+# [Suma de dígitos](https://www.aceptaelreto.com/problem/statement.php?id=140)
 Se trata de implementar un programa que sume los dígitos de un número entero no negativo. Por ejemplo, la suma de los dígitos del 3433 es 13.
 
 Para darle un poco más de emoción, el programa no se limitará a escribir el resultado de la suma, sino que también escribirá todos los sumandos utilizados: 3 + 4 + 3 + 3 = 13.
@@ -43,3 +43,14 @@ La entrada consta de una serie de casos de prueba terminados con un número nega
 Para cada caso de prueba se mostrará una línea en la que aparecerán cada uno de los dígitos separados por el signo +, tras lo cual aparecerá el símbolo = y la suma de todos los dígitos.
 
 Ten en cuenta que antes y después de cada símbolo (+ y =) hay un espacio.
+
+# [Zapping](https://www.aceptaelreto.com/problem/statement.php?id=166)
+Mi tele tiene 99 canales correlativos que van desde el canal número 1 al 99. Hace algún tiempo se me estropeó el mando a distancia, y no me funcionan los números, por lo que no puedo acceder a mi canal favorito con ellos. Al menos, todavía funcionan los botones de pasar al siguiente canal y al anterior. No quiero que también estos botones se me rompan, de modo que siempre intento pulsarlos el menor número de veces.
+
+Sabiendo que al pasar al siguiente canal desde el 99 la tele me salta al 1, y viceversa, ¿cuántas veces tengo que avanzar o retroceder de canal para pasar de un canal A a un canal B de forma óptima?
+
+## Entrada
+La entrada consta de una serie de casos de prueba consistentes en dos valores entre 1 y 99, el primero correspondiente al canal en el que me encuentro y el segundo al canal al que quiero llegar. La entrada termina cuando los dos números son 0.
+
+## Salida
+Para cada caso de prueba se escribirá una línea en la que aparecerá el número de veces que tengo que saltar de canal para conseguir mi objetivo de forma óptima.
