@@ -54,3 +54,12 @@ La entrada consta de una serie de casos de prueba consistentes en dos valores en
 
 ## Salida
 Para cada caso de prueba se escribirá una línea en la que aparecerá el número de veces que tengo que saltar de canal para conseguir mi objetivo de forma óptima.
+
+# [Números afortunados](https://www.aceptaelreto.com/problem/statement.php?id=146)
+Dado un n ≥ 2, se llaman números afortunados a los que resultan de ejecutar el siguiente proceso: se comienza generando una lista que contiene los números desde 1 hasta N en este orden; se elimina de la lista un número de cada 2 (es decir, los números 1, 3, 5, etc.); de la lista final resultante se elimina un número de cada 3, etc. El proceso termina cuando se va a eliminar un número de cada m y el número de elementos que quedan es menor que m. Los números que queden en la lista en este momento son los afortunados.
+
+## Entrada
+La entrada consistirá en distintos casos de prueba, cada uno en una línea. Cada caso de prueba contiene el número con el que se calcularán los números afortunados. Ese número será siempre mayor o igual que 2 y no mayor que 100.000. La entrada terminará con un 0, que marcará el final de la entrada y no generará salida.
+
+## Salida
+Para cada caso de prueba se escribirá una línea que contendrá al principio el n de partida, seguido dos puntos, un espacio y todos los números afortunados en orden decreciente. 
